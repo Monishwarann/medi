@@ -33,6 +33,7 @@ desktop.ini
 .env.production.local
 *.env
 *.env.*
+!.env.example
 
 # Node / JS dependencies
 node_modules/
